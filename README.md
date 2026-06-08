@@ -1,4 +1,4 @@
-Nassau Project
+Nassau Project:
 The Nassau Project is an inventory management and data analysis solution designed to streamline stock control and reporting. This project provides a structured approach to tracking items, calculating financial values, and visualizing distribution across various warehouse locations.
 
 Overview
